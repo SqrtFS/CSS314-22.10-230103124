@@ -1,0 +1,3 @@
+{"type": "calibration", "attempt": 1, "size": 64, "seconds": 2.499001666903496, "timestamp": "2026-12-03T12:36:38+0500", "parent_pid": 3353, "platform": "macOS-14.8.9-arm64-arm-64bit-Mach-O", "python": "3.14.8", "cpu_count": 8, "gil_enabled": true}
+{"type": "calibration", "attempt": 2, "size": 640, "seconds": 24.4693693339359, "timestamp": "2026-12-03T12:37:02+0500", "parent_pid": 3353, "platform": "macOS-14.8.9-arm64-arm-64bit-Mach-O", "python": "3.14.8", "cpu_count": 8, "gil_enabled": true}
+{"type": "calibration", "attempt": 3, "size": 6400, "seconds": 277.99092762498185, "timestamp": "2026-12-03T12:41:40+0500", "parent_pid": 3353, "platform": "macOS-14.8.9-arm64-arm-64bit-Mach-O", "python": "3.14.8", "cpu_count": 8, "gil_enabled": true}
